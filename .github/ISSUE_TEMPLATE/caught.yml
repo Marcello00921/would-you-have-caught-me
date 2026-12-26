@@ -1,0 +1,23 @@
+name: An AI was wrong with me / Uma IA errou comigo
+description: What it said, what was true, and how you found out. / O que ela disse, o que era verdade e como você descobriu.
+body:
+  - type: markdown
+    attributes:
+      value: "This is public. Leave out names, companies and private data. / Isto é público: não ponha nomes, empresas nem dados pessoais."
+  - type: textarea
+    id: said
+    attributes: {label: "What did the AI say? / O que a IA disse?"}
+    validations: {required: true}
+  - type: textarea
+    id: truth
+    attributes: {label: "What was true? / O que era verdade?"}
+    validations: {required: true}
+  - type: textarea
+    id: how
+    attributes: {label: "How did you find out? / Como você descobriu?"}
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: "May we use it? / Podemos usar?"
+      options:
+        - label: "Yes, in a future edition, without my name. / Sim, numa próxima edição, sem o meu nome."
