@@ -14,6 +14,6 @@ Nothing is invented to make the game harder. The mistakes are real, and so are t
 
 ## How it is made
 
-One static page per language, no tracking, no answers stored. Every statement has to trace back to a record of that day's work, with a source for what is true, and another copy of the AI tries to prove the page wrong before it goes live. In edition 1 it did: a seventh statement was struck out.
+One static page per language. No cookies, no answers stored; it only counts how many times it is opened, started, finished and shared. Every statement has to trace back to a record of that day's work, with a source for what is true, and another copy of the AI tries to prove the page wrong before it goes live. In edition 1 it did: a seventh statement was struck out.
 
 Made by Marcello Zamproni and the AI that works for him (Claude, by Anthropic). Not affiliated with Anthropic or with any company mentioned.
